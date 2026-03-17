@@ -6,7 +6,7 @@ package latihanobjectclass;
 
 /**
  *
- * @author erlangga
+ * @author m ikman
  */
 public class PersegiPanjang {
 

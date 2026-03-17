@@ -5,7 +5,7 @@ package latihanobjectclass;
 
 /**
  * Ini adalah kelas main untuk memanggil kelas - kelas di java
- * @author erlangga
+ * @author m ikman
  */
 public class LatihanPersegiPanjang {
 
